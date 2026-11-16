@@ -12,7 +12,7 @@ int main(){
         if((arr[i]>='A'&&arr[i]<='Z') ||( arr[i]>='a'&&arr[i]<='z')){
             alpha++;
         }
-        else if(arr[i]>='0'&&arr[i]<='1'){
+        else if(arr[i]>='0'&&arr[i]<='9'){
             dig++;
 
         }
