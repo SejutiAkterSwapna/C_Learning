@@ -54,7 +54,8 @@ int checkPassFail(float mark[]){
     }
     return status;
 }
-void displayResult(char name[], int id, float mark[], float total, float avg, char grade, int pass){
+void displayResult(char name[], int id, float mark[], float total,
+                   float avg, char grade, int pass){
     printf("--------RESULT SHEET--------\n");
     printf("Student Name: %s\nStudent ID: %d\n",name,id);
     printf("----------------------------\n");

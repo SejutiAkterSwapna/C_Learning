@@ -3,13 +3,14 @@ int main(){
     int n,sum=0;
     printf("Enter arr size: ");
     scanf("%d",&n);
-    int arr[n],max= arr[0],min=arr[0];
-
+    int arr[n];
     printf("Enter arr element: ");
     for(int i=0; i<n; i++){
         scanf("%d",&arr[i]);
+    }
+    int max = arr[0], min = arr[0];
+    for(int i=0; i<n; i++){
         sum+=arr[i];
-
         if(arr[i]>max){
             max=arr[i];
         }
